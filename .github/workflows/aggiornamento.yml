@@ -1,7 +1,7 @@
 
 name: Verifica palinsesto sportivo
 
-on:
+'on':
   workflow_dispatch:
 
 permissions:
@@ -36,4 +36,3 @@ jobs:
             git commit -m "Aggiornamento palinsesto"
             git push
           )
-
