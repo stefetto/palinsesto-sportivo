@@ -1,1 +1,39 @@
 
+name: Verifica palinsesto sportivo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  aggiorna:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Scarica repository
+        uses: actions/checkout@v4
+
+      - name: Installa Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installa dipendenze
+        run: |
+          pip install -r requirements.txt
+
+      - name: Genera palinsesto
+        run: python aggiorna.py
+
+      - name: Salva JSON
+        run: |
+          git config user.name "Palinsesto Bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/palinsesto.json
+          git diff --cached --quiet || (
+            git commit -m "Aggiornamento palinsesto"
+            git push
+          )
+
