@@ -1,8 +1,187 @@
-
 {
-  "date": "2000-01-01",
-  "updated": "2000-01-01T00:00:00+01:00",
-  "source": "https://www.sportintvoggi.it/calendario-sportivo/",
-  "events": []
+  "date": "2026-12-20",
+  "updated": "2026-12-20T10:29:08.554316+01:00",
+  "source": "https://www.sportintvoggi.it/guida-tv/sport-in-tv-oggi-20-dicembre-2026-cosa-vedere-e-dove/20/12/2026/",
+  "events": [
+    {
+      "time": "09:30",
+      "title": "Sci alpino, Coppa del Mondo St. Moritz: 1ª manche gigante femminile su Rai 2 e RaiPlay in chiaro , anche Eurosport 1, Discovery+ e DAZN (pay). 2ª manche alle 12:30 su Rai 2, poi Rai Sport.",
+      "sport": "Sci",
+      "channels": [
+        "Rai 2",
+        "Rai Sport",
+        "RaiPlay",
+        "Eurosport 1",
+        "Discovery+",
+        "DAZN"
+      ],
+      "details": "09:30 – Sci alpino, Coppa del Mondo St. Moritz: 1ª manche gigante femminile su Rai 2 e RaiPlay in chiaro , anche Eurosport 1, Discovery+ e DAZN (pay). 2ª manche alle 12:30 su Rai 2, poi Rai Sport."
+    },
+    {
+      "time": "09:45",
+      "title": "Bob, Coppa del Mondo Cortina: bob a 2 femminile, 1ª manche su Rai Sport e RaiPlay in chiaro e Discovery+ (pay). 2ª manche alle 11:30.",
+      "sport": "Bob",
+      "channels": [
+        "Rai Sport",
+        "RaiPlay",
+        "Discovery+"
+      ],
+      "details": "09:45 – Bob, Coppa del Mondo Cortina: bob a 2 femminile, 1ª manche su Rai Sport e RaiPlay in chiaro e Discovery+ (pay). 2ª manche alle 11:30."
+    },
+    {
+      "time": "10:30",
+      "title": "Sci alpino, Coppa del Mondo Alta Badia: 1ª manche gigante maschile su Rai 2 e RaiPlay in chiaro , anche Eurosport 1, Discovery+ e DAZN (pay). 2ª manche alle 13:30.",
+      "sport": "Sci",
+      "channels": [
+        "Rai 2",
+        "RaiPlay",
+        "Eurosport 1",
+        "Discovery+",
+        "DAZN"
+      ],
+      "details": "10:30 – Sci alpino, Coppa del Mondo Alta Badia: 1ª manche gigante maschile su Rai 2 e RaiPlay in chiaro , anche Eurosport 1, Discovery+ e DAZN (pay). 2ª manche alle 13:30."
+    },
+    {
+      "time": "11:00",
+      "title": "Calcio Primavera, Juventus-Fiorentina: diretta su Sportitalia in chiaro .",
+      "sport": "Calcio",
+      "channels": [
+        "Sportitalia"
+      ],
+      "details": "11:00 – Calcio Primavera, Juventus-Fiorentina: diretta su Sportitalia in chiaro ."
+    },
+    {
+      "time": "12:30",
+      "title": "Serie A, Fiorentina-Bologna: su DAZN e DAZN 1 (canale 214 Sky), a pagamento.",
+      "sport": "Calcio",
+      "channels": [
+        "DAZN",
+        "DAZN 1"
+      ],
+      "details": "12:30 – Serie A, Fiorentina-Bologna: su DAZN e DAZN 1 (canale 214 Sky), a pagamento."
+    },
+    {
+      "time": "13:30",
+      "title": "Bob a 4 maschile, Cortina: 1ª manche su RaiPlay Sport 2 e Discovery+; 2ª manche alle 15:00.",
+      "sport": "Bob",
+      "channels": [
+        "RaiPlay",
+        "Discovery+"
+      ],
+      "details": "13:30 – Bob a 4 maschile, Cortina: 1ª manche su RaiPlay Sport 2 e Discovery+; 2ª manche alle 15:00."
+    },
+    {
+      "time": "15:00",
+      "title": "Serie A: Torino-Cagliari su DAZN e DAZN 1, Venezia-Monza su DAZN e DAZN 2 (canale 215 Sky), con Zona Serie A su DAZN. Tutto a pagamento.",
+      "sport": "Calcio",
+      "channels": [
+        "DAZN",
+        "DAZN 1",
+        "DAZN 2"
+      ],
+      "details": "15:00 – Serie A: Torino-Cagliari su DAZN e DAZN 1, Venezia-Monza su DAZN e DAZN 2 (canale 215 Sky), con Zona Serie A su DAZN. Tutto a pagamento."
+    },
+    {
+      "time": "15:00",
+      "title": "Volley A1 femminile, Busto Arsizio-Conegliano: su DAZN (pay) e YouTube Lega Volley Femminile in chiaro . Alle 16:00 Vero Volley Milano-Macerata su DAZN e YouTube; Scandicci-Vallefoglia su DAZN.",
+      "sport": "Volley",
+      "channels": [
+        "DAZN",
+        "YouTube Lega Volley"
+      ],
+      "details": "15:00 – Volley A1 femminile, Busto Arsizio-Conegliano: su DAZN (pay) e YouTube Lega Volley Femminile in chiaro . Alle 16:00 Vero Volley Milano-Macerata su DAZN e YouTube; Scandicci-Vallefoglia su DAZN."
+    },
+    {
+      "time": "16:00",
+      "title": "Basket Serie A, Venezia-Olimpia Milano: su Cielo in chiaro .",
+      "sport": "Calcio",
+      "channels": [
+        "Cielo"
+      ],
+      "details": "16:00 – Basket Serie A, Venezia-Olimpia Milano: su Cielo in chiaro ."
+    },
+    {
+      "time": "16:00",
+      "title": "SuperLega volley, Trento-Cuneo: su DAZN e VBTV, a pagamento.",
+      "sport": "Volley",
+      "channels": [
+        "DAZN",
+        "VBTV"
+      ],
+      "details": "16:00 – SuperLega volley, Trento-Cuneo: su DAZN e VBTV, a pagamento."
+    },
+    {
+      "time": "17:30",
+      "title": "Premier League, Arsenal-Manchester United: su Sky Sport Uno e NOW, a pagamento.",
+      "sport": "Calcio",
+      "channels": [
+        "Sky Sport Uno",
+        "NOW"
+      ],
+      "details": "17:30 – Premier League, Arsenal-Manchester United: su Sky Sport Uno e NOW, a pagamento."
+    },
+    {
+      "time": "18:00",
+      "title": "Serie A, Genoa-Udinese: su DAZN, Sky Sport Calcio, Sky Sport 4K e NOW, a pagamento.",
+      "sport": "Calcio",
+      "channels": [
+        "DAZN",
+        "Sky Sport Calcio",
+        "Sky Sport 4K",
+        "NOW"
+      ],
+      "details": "18:00 – Serie A, Genoa-Udinese: su DAZN, Sky Sport Calcio, Sky Sport 4K e NOW, a pagamento."
+    },
+    {
+      "time": "18:00",
+      "title": "Finale Mondiale per club volley maschile, Perugia-Zawiercie a Częstochowa: su DAZN e VBTV, senza diretta TV .",
+      "sport": "Volley",
+      "channels": [
+        "DAZN",
+        "VBTV"
+      ],
+      "details": "18:00 – Finale Mondiale per club volley maschile, Perugia-Zawiercie a Częstochowa: su DAZN e VBTV, senza diretta TV ."
+    },
+    {
+      "time": "18:00",
+      "title": "SuperLega, Modena-Allianz Milano: su Rai Sport e RaiPlay in chiaro , anche VBTV (pay). Alle 19:00 Monza-Civitanova su DAZN e VBTV.",
+      "sport": "Altri sport",
+      "channels": [
+        "Rai Sport",
+        "RaiPlay",
+        "DAZN",
+        "VBTV"
+      ],
+      "details": "18:00 – SuperLega, Modena-Allianz Milano: su Rai Sport e RaiPlay in chiaro , anche VBTV (pay). Alle 19:00 Monza-Civitanova su DAZN e VBTV."
+    },
+    {
+      "time": "20:45",
+      "title": "Serie A, Atalanta-Napoli: su DAZN e DAZN 1 (canale 214 Sky), a pagamento.",
+      "sport": "Calcio",
+      "channels": [
+        "DAZN",
+        "DAZN 1"
+      ],
+      "details": "20:45 – Serie A, Atalanta-Napoli: su DAZN e DAZN 1 (canale 214 Sky), a pagamento."
+    },
+    {
+      "time": "20:45",
+      "title": "Basket A2, Avellino-Livorno: su Rai Sport e RaiPlay in chiaro .",
+      "sport": "Basket",
+      "channels": [
+        "Rai Sport",
+        "RaiPlay"
+      ],
+      "details": "20:45 – Basket A2, Avellino-Livorno: su Rai Sport e RaiPlay in chiaro ."
+    },
+    {
+      "time": "21:00",
+      "title": "Liga, Deportivo La Coruña-Real Madrid: su DAZN, a pagamento.",
+      "sport": "Calcio",
+      "channels": [
+        "DAZN"
+      ],
+      "details": "21:00 – Liga, Deportivo La Coruña-Real Madrid: su DAZN, a pagamento."
+    }
+  ]
 }
-
